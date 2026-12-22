@@ -1,0 +1,13 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"safedelete": "محفوظ مٹاوݨ",
+	"safedelete-desc": "صفحہ صرف تدھاں مٹاؤ جݙاں مخصوص ناں تھاواں وچ اوندے نال جُڑدے کوئی صفحے کائنی ہن",
+	"safedelete-title": "\"$1\" مٹاؤ",
+	"safedelete-missingpagename": "صفحے دا ناں کائنی ہے۔",
+	"safedelete-missingnamespaces": "خصوصی مٹاوݨ دے ناں تھاواں دی فہرست مقرر کائنی ہے۔",
+	"safedelete-cannotdelete": "صفحہ \"$1\" مٹایا کائنی ونڄ سڳدا کیوں جو ہیٹھ {{PLURAL:$2|صفحے|صفحیاں}} توں اوندے کیتے لنک یا ری ڈائریکٹ ہن:"
+}
